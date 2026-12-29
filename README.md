@@ -6,7 +6,7 @@ Polaris is a true hybrid: the same clean, readable look works on HD, DT and NoMo
 
 ## Download
 
-- **Latest release:** [Polaris v1.0.0](https://github.com/hitman207/polaris/releases/latest) — download `Polaris.osk`
+- **Latest release:** [Polaris v1.0.0](https://github.com/hitman207/polaris-osu-skin/releases/latest) — download `Polaris.osk`
 - **Direct from this repo:** [`Polaris.osk`](Polaris.osk)
 - **Size:** 13,770,639 bytes · **SHA-256:** `f9859ebe0b050e577c33e14e89bcfb489f355a79f1cf9d028608147ce5212a05`
 - **o!rdr Skins:** <https://ordr.issou.best/skins/58356>
