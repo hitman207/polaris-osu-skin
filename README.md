@@ -9,7 +9,7 @@ Polaris is a true hybrid: the same clean, readable look works on HD, DT and NoMo
 - **Latest release:** [Polaris v1.0.0](https://github.com/hitman207/polaris/releases/latest) — download `Polaris.osk`
 - **Direct from this repo:** [`Polaris.osk`](Polaris.osk)
 - **Size:** 13,770,639 bytes · **SHA-256:** `f9859ebe0b050e577c33e14e89bcfb489f355a79f1cf9d028608147ce5212a05`
-- **o!rdr Skins:** <https://ordr.issou.best/skins>
+- **o!rdr Skins:** <https://ordr.issou.best/skins/58356>
 
 ## Install
 
@@ -19,17 +19,19 @@ Polaris is a true hybrid: the same clean, readable look works on HD, DT and NoMo
 
 ## Preview
 
-| Results screen | In-play (dark) |
-|---|---|
-| ![Results screen](previews/results.png) | ![In-play dark](previews/inplay-dark.png) |
+![Polaris — circles and sliders](previews/circles-sliders.png)
 
-| In-play (black) | In-play (light) |
-|---|---|
-| ![In-play black](previews/inplay-black.png) | ![In-play light](previews/inplay-light.png) |
+*Circles & sliders*
 
-![Asset sheet](previews/assets.png)
+![Polaris — streams](previews/streams.png)
 
-*Previews are generated mockups of the skin assets, not live osu! screenshots.*
+*Streams*
+
+![Polaris — jumps](previews/jumps.png)
+
+*Jumps*
+
+*Previews rendered from the Polaris skin via [o!rdr Skins](https://ordr.issou.best/skins/58356).*
 
 ## What's inside
 
